@@ -1,0 +1,35 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "test-theater"
+version = "0.1.0"
+description = "Flag hollow unit tests: tests that keep passing even when the code is broken. A 0.6B local model trained on mutation-testing labels."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "Ashish Sharda" }]
+keywords = ["testing", "mutation-testing", "test-smells", "llm", "coding-agents", "pytest"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Software Development :: Testing",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.optional-dependencies]
+model = ["llama-cpp-python>=0.3", "huggingface_hub>=0.23"]
+
+[project.scripts]
+test-theater = "testtheater.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/ashishjsharda/test-theater"
+Model = "https://huggingface.co/ashishjsharda/test-theater-qwen3-0.6b-GGUF"
+
+[tool.hatch.build.targets.wheel]
+packages = ["testtheater"]
+
+[tool.hatch.build.targets.sdist]
+include = ["testtheater", "README.md", "LICENSE"]

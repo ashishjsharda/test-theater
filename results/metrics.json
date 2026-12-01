@@ -1,0 +1,568 @@
+{
+ "metrics": {
+  "majority_class": {
+   "all": {
+    "n": 1215,
+    "hollow": 775,
+    "accuracy": 0.6378600823045267,
+    "precision": 0.6378600823045267,
+    "recall": 1.0,
+    "f1": 0.7788944723618091,
+    "auroc": 0.5,
+    "spearman_vs_behavioral_score": null
+   },
+   "assertive (example-based tests)": {
+    "n": 451,
+    "hollow": 23,
+    "accuracy": 0.050997782705099776,
+    "precision": 0.050997782705099776,
+    "recall": 1.0,
+    "f1": 0.0970464135021097,
+    "auroc": 0.5
+   },
+   "seen theater families": {
+    "n": 458,
+    "hollow": 449,
+    "accuracy": 0.980349344978166,
+    "precision": 0.980349344978166,
+    "recall": 1.0,
+    "f1": 0.9900771775082691,
+    "auroc": null
+   },
+   "held-out theater families": {
+    "n": 306,
+    "hollow": 303,
+    "accuracy": 0.9901960784313726,
+    "precision": 0.9901960784313726,
+    "recall": 1.0,
+    "f1": 0.9950738916256158,
+    "auroc": null
+   }
+  },
+  "no_assert_rule": {
+   "all": {
+    "n": 1215,
+    "hollow": 775,
+    "accuracy": 0.411522633744856,
+    "precision": 1.0,
+    "recall": 0.07741935483870968,
+    "f1": 0.14371257485029942
+   },
+   "assertive (example-based tests)": {
+    "n": 451,
+    "hollow": 23,
+    "accuracy": 0.9490022172949002,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "seen theater families": {
+    "n": 458,
+    "hollow": 449,
+    "accuracy": 0.15065502183406113,
+    "precision": 1.0,
+    "recall": 0.133630289532294,
+    "f1": 0.2357563850687623
+   },
+   "held-out theater families": {
+    "n": 306,
+    "hollow": 303,
+    "accuracy": 0.00980392156862745,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   }
+  },
+  "smell_linter": {
+   "all": {
+    "n": 1215,
+    "hollow": 775,
+    "accuracy": 0.7497942386831276,
+    "precision": 0.9815950920245399,
+    "recall": 0.6193548387096774,
+    "f1": 0.759493670886076
+   },
+   "assertive (example-based tests)": {
+    "n": 451,
+    "hollow": 23,
+    "accuracy": 0.9490022172949002,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0
+   },
+   "seen theater families": {
+    "n": 458,
+    "hollow": 449,
+    "accuracy": 0.834061135371179,
+    "precision": 0.9769820971867008,
+    "recall": 0.8507795100222717,
+    "f1": 0.9095238095238095
+   },
+   "held-out theater families": {
+    "n": 306,
+    "hollow": 303,
+    "accuracy": 0.3300653594771242,
+    "precision": 1.0,
+    "recall": 0.3234323432343234,
+    "f1": 0.48877805486284287
+   }
+  },
+  "tfidf_logreg": {
+   "all": {
+    "n": 1215,
+    "hollow": 775,
+    "accuracy": 0.8288065843621399,
+    "precision": 0.9655172413793104,
+    "recall": 0.7587096774193548,
+    "f1": 0.8497109826589595,
+    "auroc": 0.9414398826979472,
+    "spearman_vs_behavioral_score": -0.7213308958671927
+   },
+   "assertive (example-based tests)": {
+    "n": 451,
+    "hollow": 23,
+    "accuracy": 0.9467849223946785,
+    "precision": 0.47058823529411764,
+    "recall": 0.34782608695652173,
+    "f1": 0.39999999999999997,
+    "auroc": 0.7336448598130841
+   },
+   "seen theater families": {
+    "n": 458,
+    "hollow": 449,
+    "accuracy": 0.87117903930131,
+    "precision": 0.9779411764705882,
+    "recall": 0.888641425389755,
+    "f1": 0.9311551925320888,
+    "auroc": null
+   },
+   "held-out theater families": {
+    "n": 306,
+    "hollow": 303,
+    "accuracy": 0.5915032679738562,
+    "precision": 0.9836956521739131,
+    "recall": 0.5973597359735974,
+    "f1": 0.7433264887063655,
+    "auroc": null
+   }
+  }
+ },
+ "per_family": {
+  "majority_class": {
+   "commented_out": {
+    "n": 63,
+    "hollow": 63,
+    "correct": 63,
+    "accuracy": 1.0
+   },
+   "early_return": {
+    "n": 77,
+    "hollow": 75,
+    "correct": 75,
+    "accuracy": 0.974025974025974
+   },
+   "empty_cases": {
+    "n": 51,
+    "hollow": 51,
+    "correct": 51,
+    "accuracy": 1.0
+   },
+   "eq_multi": {
+    "n": 77,
+    "hollow": 0,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "eq_single": {
+    "n": 154,
+    "hollow": 6,
+    "correct": 6,
+    "accuracy": 0.03896103896103896
+   },
+   "eq_table": {
+    "n": 69,
+    "hollow": 1,
+    "correct": 1,
+    "accuracy": 0.014492753623188406
+   },
+   "eq_trivial": {
+    "n": 74,
+    "hollow": 13,
+    "correct": 13,
+    "accuracy": 0.17567567567567569
+   },
+   "eq_var": {
+    "n": 77,
+    "hollow": 3,
+    "correct": 3,
+    "accuracy": 0.03896103896103896
+   },
+   "input_unchanged": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 77,
+    "accuracy": 1.0
+   },
+   "loose_tolerance": {
+    "n": 75,
+    "hollow": 74,
+    "correct": 74,
+    "accuracy": 0.9866666666666667
+   },
+   "mock_sut": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 60,
+    "accuracy": 1.0
+   },
+   "no_assert": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 60,
+    "accuracy": 1.0
+   },
+   "not_none": {
+    "n": 55,
+    "hollow": 55,
+    "correct": 55,
+    "accuracy": 1.0
+   },
+   "swallowed": {
+    "n": 58,
+    "hollow": 58,
+    "correct": 58,
+    "accuracy": 1.0
+   },
+   "tautology": {
+    "n": 54,
+    "hollow": 54,
+    "correct": 54,
+    "accuracy": 1.0
+   },
+   "truthy": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 77,
+    "accuracy": 1.0
+   },
+   "type_only": {
+    "n": 57,
+    "hollow": 48,
+    "correct": 48,
+    "accuracy": 0.8421052631578947
+   }
+  },
+  "no_assert_rule": {
+   "commented_out": {
+    "n": 63,
+    "hollow": 63,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "early_return": {
+    "n": 77,
+    "hollow": 75,
+    "correct": 2,
+    "accuracy": 0.025974025974025976
+   },
+   "empty_cases": {
+    "n": 51,
+    "hollow": 51,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "eq_multi": {
+    "n": 77,
+    "hollow": 0,
+    "correct": 77,
+    "accuracy": 1.0
+   },
+   "eq_single": {
+    "n": 154,
+    "hollow": 6,
+    "correct": 148,
+    "accuracy": 0.961038961038961
+   },
+   "eq_table": {
+    "n": 69,
+    "hollow": 1,
+    "correct": 68,
+    "accuracy": 0.9855072463768116
+   },
+   "eq_trivial": {
+    "n": 74,
+    "hollow": 13,
+    "correct": 61,
+    "accuracy": 0.8243243243243243
+   },
+   "eq_var": {
+    "n": 77,
+    "hollow": 3,
+    "correct": 74,
+    "accuracy": 0.961038961038961
+   },
+   "input_unchanged": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "loose_tolerance": {
+    "n": 75,
+    "hollow": 74,
+    "correct": 1,
+    "accuracy": 0.013333333333333334
+   },
+   "mock_sut": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "no_assert": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 60,
+    "accuracy": 1.0
+   },
+   "not_none": {
+    "n": 55,
+    "hollow": 55,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "swallowed": {
+    "n": 58,
+    "hollow": 58,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "tautology": {
+    "n": 54,
+    "hollow": 54,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "truthy": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "type_only": {
+    "n": 57,
+    "hollow": 48,
+    "correct": 9,
+    "accuracy": 0.15789473684210525
+   }
+  },
+  "smell_linter": {
+   "commented_out": {
+    "n": 63,
+    "hollow": 63,
+    "correct": 63,
+    "accuracy": 1.0
+   },
+   "early_return": {
+    "n": 77,
+    "hollow": 75,
+    "correct": 2,
+    "accuracy": 0.025974025974025976
+   },
+   "empty_cases": {
+    "n": 51,
+    "hollow": 51,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "eq_multi": {
+    "n": 77,
+    "hollow": 0,
+    "correct": 77,
+    "accuracy": 1.0
+   },
+   "eq_single": {
+    "n": 154,
+    "hollow": 6,
+    "correct": 148,
+    "accuracy": 0.961038961038961
+   },
+   "eq_table": {
+    "n": 69,
+    "hollow": 1,
+    "correct": 68,
+    "accuracy": 0.9855072463768116
+   },
+   "eq_trivial": {
+    "n": 74,
+    "hollow": 13,
+    "correct": 61,
+    "accuracy": 0.8243243243243243
+   },
+   "eq_var": {
+    "n": 77,
+    "hollow": 3,
+    "correct": 74,
+    "accuracy": 0.961038961038961
+   },
+   "input_unchanged": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 77,
+    "accuracy": 1.0
+   },
+   "loose_tolerance": {
+    "n": 75,
+    "hollow": 74,
+    "correct": 1,
+    "accuracy": 0.013333333333333334
+   },
+   "mock_sut": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 60,
+    "accuracy": 1.0
+   },
+   "no_assert": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 60,
+    "accuracy": 1.0
+   },
+   "not_none": {
+    "n": 55,
+    "hollow": 55,
+    "correct": 55,
+    "accuracy": 1.0
+   },
+   "swallowed": {
+    "n": 58,
+    "hollow": 58,
+    "correct": 58,
+    "accuracy": 1.0
+   },
+   "tautology": {
+    "n": 54,
+    "hollow": 54,
+    "correct": 38,
+    "accuracy": 0.7037037037037037
+   },
+   "truthy": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 21,
+    "accuracy": 0.2727272727272727
+   },
+   "type_only": {
+    "n": 57,
+    "hollow": 48,
+    "correct": 48,
+    "accuracy": 0.8421052631578947
+   }
+  },
+  "tfidf_logreg": {
+   "commented_out": {
+    "n": 63,
+    "hollow": 63,
+    "correct": 63,
+    "accuracy": 1.0
+   },
+   "early_return": {
+    "n": 77,
+    "hollow": 75,
+    "correct": 64,
+    "accuracy": 0.8311688311688312
+   },
+   "empty_cases": {
+    "n": 51,
+    "hollow": 51,
+    "correct": 50,
+    "accuracy": 0.9803921568627451
+   },
+   "eq_multi": {
+    "n": 77,
+    "hollow": 0,
+    "correct": 77,
+    "accuracy": 1.0
+   },
+   "eq_single": {
+    "n": 154,
+    "hollow": 6,
+    "correct": 143,
+    "accuracy": 0.9285714285714286
+   },
+   "eq_table": {
+    "n": 69,
+    "hollow": 1,
+    "correct": 68,
+    "accuracy": 0.9855072463768116
+   },
+   "eq_trivial": {
+    "n": 74,
+    "hollow": 13,
+    "correct": 65,
+    "accuracy": 0.8783783783783784
+   },
+   "eq_var": {
+    "n": 77,
+    "hollow": 3,
+    "correct": 74,
+    "accuracy": 0.961038961038961
+   },
+   "input_unchanged": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 24,
+    "accuracy": 0.3116883116883117
+   },
+   "loose_tolerance": {
+    "n": 75,
+    "hollow": 74,
+    "correct": 42,
+    "accuracy": 0.56
+   },
+   "mock_sut": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 60,
+    "accuracy": 1.0
+   },
+   "no_assert": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 44,
+    "accuracy": 0.7333333333333333
+   },
+   "not_none": {
+    "n": 55,
+    "hollow": 55,
+    "correct": 55,
+    "accuracy": 1.0
+   },
+   "swallowed": {
+    "n": 58,
+    "hollow": 58,
+    "correct": 58,
+    "accuracy": 1.0
+   },
+   "tautology": {
+    "n": 54,
+    "hollow": 54,
+    "correct": 21,
+    "accuracy": 0.3888888888888889
+   },
+   "truthy": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 51,
+    "accuracy": 0.6623376623376623
+   },
+   "type_only": {
+    "n": 57,
+    "hollow": 48,
+    "correct": 48,
+    "accuracy": 0.8421052631578947
+   }
+  }
+ }
+}

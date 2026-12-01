@@ -1,0 +1,11 @@
+- id: test-theater
+  name: test-theater (flag hollow tests)
+  entry: test-theater
+  language: python
+  additional_dependencies: ["llama-cpp-python>=0.3", "huggingface_hub>=0.23"]
+  files: (^|/)(test_.*|.*_test)\.py$
+- id: test-theater-lint
+  name: test-theater (smell rules only, no model)
+  entry: test-theater --linter-only
+  language: python
+  files: (^|/)(test_.*|.*_test)\.py$
