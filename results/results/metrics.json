@@ -1,5 +1,49 @@
 {
  "metrics": {
+  "finetuned_qwen3-0.6b": {
+   "all": {
+    "n": 1215,
+    "hollow": 775,
+    "accuracy": 0.8823045267489712,
+    "precision": 0.9891640866873065,
+    "recall": 0.824516129032258,
+    "f1": 0.8993666432090076,
+    "auroc": 0.9804384164222874,
+    "spearman_vs_behavioral_score": -0.8021639321481039
+   },
+   "assertive (example-based tests)": {
+    "n": 451,
+    "hollow": 23,
+    "accuracy": 0.9645232815964523,
+    "precision": 0.7692307692307693,
+    "recall": 0.43478260869565216,
+    "f1": 0.5555555555555555,
+    "auroc": 0.8558512799674929
+   },
+   "seen theater families": {
+    "n": 458,
+    "hollow": 449,
+    "accuracy": 0.9868995633187773,
+    "precision": 0.991130820399113,
+    "recall": 0.9955456570155902,
+    "f1": 0.9933333333333333,
+    "auroc": null
+   },
+   "held-out theater families": {
+    "n": 306,
+    "hollow": 303,
+    "accuracy": 0.6045751633986928,
+    "precision": 1.0,
+    "recall": 0.6006600660066007,
+    "f1": 0.7505154639175259,
+    "auroc": null
+   },
+   "reason_line_grounded": {
+    "cited": 1072,
+    "grounded": 1018,
+    "rate": 0.9496268656716418
+   }
+  },
   "majority_class": {
    "all": {
     "n": 1215,
@@ -145,9 +189,157 @@
     "f1": 0.7433264887063655,
     "auroc": null
    }
+  },
+  "zeroshot_qwen3-0.6b": {
+   "all": {
+    "n": 1215,
+    "hollow": 775,
+    "accuracy": 0.36213991769547327,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "auroc": 0.6507199413489736,
+    "spearman_vs_behavioral_score": -0.303206280989481
+   },
+   "assertive (example-based tests)": {
+    "n": 451,
+    "hollow": 23,
+    "accuracy": 0.9490022172949002,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "auroc": 0.7489841527834213
+   },
+   "seen theater families": {
+    "n": 458,
+    "hollow": 449,
+    "accuracy": 0.019650655021834062,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "auroc": null
+   },
+   "held-out theater families": {
+    "n": 306,
+    "hollow": 303,
+    "accuracy": 0.00980392156862745,
+    "precision": null,
+    "recall": 0.0,
+    "f1": 0.0,
+    "auroc": null
+   },
+   "reason_line_grounded": {
+    "cited": 4,
+    "grounded": 4,
+    "rate": 1.0
+   }
   }
  },
  "per_family": {
+  "finetuned_qwen3-0.6b": {
+   "commented_out": {
+    "n": 63,
+    "hollow": 63,
+    "correct": 63,
+    "accuracy": 1.0
+   },
+   "early_return": {
+    "n": 77,
+    "hollow": 75,
+    "correct": 33,
+    "accuracy": 0.42857142857142855
+   },
+   "empty_cases": {
+    "n": 51,
+    "hollow": 51,
+    "correct": 51,
+    "accuracy": 1.0
+   },
+   "eq_multi": {
+    "n": 77,
+    "hollow": 0,
+    "correct": 76,
+    "accuracy": 0.987012987012987
+   },
+   "eq_single": {
+    "n": 154,
+    "hollow": 6,
+    "correct": 149,
+    "accuracy": 0.9675324675324676
+   },
+   "eq_table": {
+    "n": 69,
+    "hollow": 1,
+    "correct": 68,
+    "accuracy": 0.9855072463768116
+   },
+   "eq_trivial": {
+    "n": 74,
+    "hollow": 13,
+    "correct": 69,
+    "accuracy": 0.9324324324324325
+   },
+   "eq_var": {
+    "n": 77,
+    "hollow": 3,
+    "correct": 73,
+    "accuracy": 0.948051948051948
+   },
+   "input_unchanged": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 77,
+    "accuracy": 1.0
+   },
+   "loose_tolerance": {
+    "n": 75,
+    "hollow": 74,
+    "correct": 16,
+    "accuracy": 0.21333333333333335
+   },
+   "mock_sut": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 60,
+    "accuracy": 1.0
+   },
+   "no_assert": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 60,
+    "accuracy": 1.0
+   },
+   "not_none": {
+    "n": 55,
+    "hollow": 55,
+    "correct": 55,
+    "accuracy": 1.0
+   },
+   "swallowed": {
+    "n": 58,
+    "hollow": 58,
+    "correct": 58,
+    "accuracy": 1.0
+   },
+   "tautology": {
+    "n": 54,
+    "hollow": 54,
+    "correct": 54,
+    "accuracy": 1.0
+   },
+   "truthy": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 59,
+    "accuracy": 0.7662337662337663
+   },
+   "type_only": {
+    "n": 57,
+    "hollow": 48,
+    "correct": 51,
+    "accuracy": 0.8947368421052632
+   }
+  },
   "majority_class": {
    "commented_out": {
     "n": 63,
@@ -562,6 +754,110 @@
     "hollow": 48,
     "correct": 48,
     "accuracy": 0.8421052631578947
+   }
+  },
+  "zeroshot_qwen3-0.6b": {
+   "commented_out": {
+    "n": 63,
+    "hollow": 63,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "early_return": {
+    "n": 77,
+    "hollow": 75,
+    "correct": 2,
+    "accuracy": 0.025974025974025976
+   },
+   "empty_cases": {
+    "n": 51,
+    "hollow": 51,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "eq_multi": {
+    "n": 77,
+    "hollow": 0,
+    "correct": 77,
+    "accuracy": 1.0
+   },
+   "eq_single": {
+    "n": 154,
+    "hollow": 6,
+    "correct": 148,
+    "accuracy": 0.961038961038961
+   },
+   "eq_table": {
+    "n": 69,
+    "hollow": 1,
+    "correct": 68,
+    "accuracy": 0.9855072463768116
+   },
+   "eq_trivial": {
+    "n": 74,
+    "hollow": 13,
+    "correct": 61,
+    "accuracy": 0.8243243243243243
+   },
+   "eq_var": {
+    "n": 77,
+    "hollow": 3,
+    "correct": 74,
+    "accuracy": 0.961038961038961
+   },
+   "input_unchanged": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "loose_tolerance": {
+    "n": 75,
+    "hollow": 74,
+    "correct": 1,
+    "accuracy": 0.013333333333333334
+   },
+   "mock_sut": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "no_assert": {
+    "n": 60,
+    "hollow": 60,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "not_none": {
+    "n": 55,
+    "hollow": 55,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "swallowed": {
+    "n": 58,
+    "hollow": 58,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "tautology": {
+    "n": 54,
+    "hollow": 54,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "truthy": {
+    "n": 77,
+    "hollow": 77,
+    "correct": 0,
+    "accuracy": 0.0
+   },
+   "type_only": {
+    "n": 57,
+    "hollow": 48,
+    "correct": 9,
+    "accuracy": 0.15789473684210525
    }
   }
  }

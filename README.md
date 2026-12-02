@@ -38,12 +38,22 @@ Test split: 1,215 tests on 77 unseen functions. "Hollow" is the positive class.
 | "no `assert`" rule | 0.412 | 1.000 | 0.077 | 0.144 | – |
 | test-smell linter (tsDetect-style rules) | 0.750 | 0.982 | 0.619 | 0.759 | – |
 | TF-IDF + logistic regression | 0.829 | 0.966 | 0.759 | 0.850 | 0.941 |
-| Qwen3-0.6B zero-shot | *see [results/RESULTS.md](results/RESULTS.md)* | | | | |
-| **Qwen3-0.6B fine-tuned (this model)** | *see [results/RESULTS.md](results/RESULTS.md)* | | | | |
+| Qwen3-0.6B zero-shot | 0.362 | – | 0.000 | 0.000 | 0.651 |
+| **Qwen3-0.6B fine-tuned (this model)** | **0.882** | **0.989** | **0.825** | **0.899** | **0.980** |
 
-Where the baselines break:
-- **Unseen theater patterns:** the linter catches 32% and TF-IDF 60%.
-- **Subtle hollow tests** (a real `assert` on an input that never reaches the logic): the linter catches none of them.
+By slice (recall on hollow tests):
+
+| slice | fine-tuned | TF-IDF | linter | zero-shot |
+|---|---|---|---|---|
+| seen theater patterns (449) | **0.996** | 0.889 | 0.851 | 0.000 |
+| subtle hollow tests: real asserts that check nothing (23) | **0.435** | 0.348 | 0.000 | 0.000 |
+| theater patterns never seen in training (303) | **0.601** | 0.597 | 0.323 | 0.000 |
+
+- **Precision 0.989:** it almost never flags a good test, which is what matters for a CI gate.
+- **Reasons are grounded:** in 95.0% of 1,072 correct verdicts, the line the model cites really does hold a mutant that survived (hollow) or was caught (meaningful).
+- **Calibrated:** `p_hollow` has a Spearman correlation of −0.80 with the measured behavioural mutation score (TF-IDF −0.72).
+- **Where it's weak:** the unseen `loose_tolerance` pattern (`assert abs(result) < 10**12`), at 21% vs TF-IDF's 56%. It treats any numeric comparison as a real check. On unseen patterns overall it only ties TF-IDF. Fixing that is the v0.2 target.
+- The untuned base model calls every test meaningful, so all of the skill comes from the mutation-labeled fine-tune.
 
 Per-family breakdowns, the reason-grounding rate (how often a cited line really holds a surviving mutant) and the correlation between `p_hollow` and the measured mutation score are in [`results/RESULTS.md`](results/RESULTS.md).
 
